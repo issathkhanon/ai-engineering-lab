@@ -7,7 +7,11 @@ authors = [
     { name = "Issath Khan", email = "issathkhan91@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "ipykernel>=7.4.0",
+    "openai>=3.61.0",
+    "python-dotenv>=1.2.4",
+]
 
 [project.scripts]
 ai-engineering-lab = "ai_engineering_lab:main"
