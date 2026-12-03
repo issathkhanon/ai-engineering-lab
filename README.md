@@ -15,6 +15,6 @@ Folder: `01_chat_assistant/`
 | Read or run | What it covers |
 | --- | --- |
 | [chat_assistant.md](01_chat_assistant/chat_assistant.md) | The request path, message roles, and why memory is a Python list |
-| [01_build_chat_assistant.ipynb](01_chat_assistant/01_build_chat_assistant.ipynb) | One question, a call that forgets, then a call that remembers |
+| [01_build_chat_assistant.ipynb](01_chat_assistant/01_build_chat_assistant.ipynb) | One question, a call that forgets, a call that remembers, then a system instruction |
 
 The notebook reads `01_chat_assistant/.env`. Ollama must be running before you start the cells.
