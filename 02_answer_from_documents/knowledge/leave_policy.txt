@@ -1,0 +1,4 @@
+Staff get 12 paid leave days each year.
+Leave must be requested at least 2 days before the start date.
+Sick leave can be taken on the same day, but a message to the manager is required.
+Unused leave days do not carry into the next year.
