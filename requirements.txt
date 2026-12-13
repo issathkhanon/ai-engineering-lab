@@ -2,3 +2,5 @@ ipykernel
 openai
 python-dotenv
 numpy
+fastmcp
+pylance

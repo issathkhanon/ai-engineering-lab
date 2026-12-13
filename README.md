@@ -62,8 +62,21 @@ The notes are in `02_answer_from_documents/knowledge/`:
 
 A question that matches a note, such as "How many paid leave days do staff get?", should choose that file. "What time does the school bus arrive?" matches none of them. The notebook adds a note to the prompt only when the best score is above 0.5.
 
+### 3. Choose and call a tool
+
+Folder: `03_call_a_tool/`
+
+| Read or run | What it covers |
+| --- | --- |
+| [call_a_tool.md](03_call_a_tool/call_a_tool.md) | The tool server, the planner, `await`, and where the tool sentence is stored |
+| [tool_server.py](03_call_a_tool/tool_server.py) | Four small tools: leave, password, kettle, and rent |
+| [01_choose_and_call_a_tool.ipynb](03_call_a_tool/01_choose_and_call_a_tool.ipynb) | Connect, choose one tool name, call it, then answer from the tool text |
+
+The model only returns a tool name. Python calls `tool_server.py`. If no tool fits, the notebook says `I don't have an answer.`
+
 ## Study order
 
 1. Complete the Ollama setup and run `ollama list`.
 2. Work through `01_chat_assistant`.
 3. Work through `02_answer_from_documents`.
+4. Work through `03_call_a_tool`.
