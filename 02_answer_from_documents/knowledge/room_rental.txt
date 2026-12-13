@@ -1,0 +1,4 @@
+The room rent is 8000 rupees per month.
+Rent is due on the 5th day of each month.
+The tenant must give 30 days notice before leaving.
+The owner will return the deposit within 7 days after the room is vacated.

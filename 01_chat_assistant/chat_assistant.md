@@ -74,7 +74,12 @@ messages = [
 | `user` | The person typing |
 | `assistant` | The model’s earlier reply |
 
-This lesson uses `user` and `assistant`. A `system` message is optional. If you add one, put it first.
+Put a `system` message first when you want to give the assistant a job. The role name is lowercase. The travel-guide loop in the notebook starts with this instruction and keeps it in the list:
+
+```text
+[ system: "You are a friendly travel guide. Reply in at most 3 short sentences." ]
+[ user: "I am going to Malaysia soon. What should I see and eat?" ]
+```
 
 The reply object is nested. The sentence you want is not the whole object.
 
@@ -140,3 +145,4 @@ Type `quit` to leave either loop. The check uses `lower()`, so `Quit` and `QUIT`
 3. Send a second question alone, and see that the name was forgotten.
 4. Send the same two questions as one growing list, and see that the name is remembered.
 5. Run the interactive loop and stop it with `quit`.
+6. Start a second loop with a `system` message so the assistant stays a travel guide.

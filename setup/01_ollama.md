@@ -114,7 +114,25 @@ curl http://localhost:11434/api/chat \
   }'
 ```
 
-## 7. Stop the Homebrew service
+## 7. Download the embedding model
+
+The document-search lesson turns text into a list of numbers. That model is separate from `qwen3:4b`.
+
+Download it:
+
+```bash
+ollama pull nomic-embed-text
+```
+
+Check that it is on this machine:
+
+```bash
+ollama list
+```
+
+`nomic-embed-text` should appear in the list before you run the document-search notebook.
+
+## 8. Stop the Homebrew service
 
 Run this only if you started Ollama with `brew services`:
 
