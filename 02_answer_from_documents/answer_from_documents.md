@@ -2,7 +2,7 @@
 
 This lesson teaches a small retrieval-augmented generation system, usually called RAG. The chat model does not know the leave rule, the password rule, the kettle steps, or the room rent. Those facts live in text files. The notebook finds the closest file, then asks the model to answer from that file.
 
-The notebook is `01_search_and_answer.ipynb`. Read this page first, then run the notebook from top to bottom.
+The notebook is `01_search_and_answer.ipynb`. The chat client comes from `load_chat_client()`, the same helper lesson 1 uses. Read this page first, then run the notebook from top to bottom.
 
 Before you start:
 

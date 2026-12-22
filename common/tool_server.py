@@ -1,6 +1,12 @@
+"""Four small tools that lessons 3 and 4 call.
+
+Each docstring below becomes the tool description the planner reads.
+The planner never sees the Python code inside a function.
+"""
+
 from fastmcp import FastMCP
 
-mcp = FastMCP("Server")
+mcp = FastMCP("Office tools")
 
 
 @mcp.tool()

@@ -37,7 +37,7 @@ The model does not see your screen. It sees only the list of messages you send i
 
 ## The three settings
 
-The notebook reads three values from `.env`. They stay out of the code so you can change the model without editing the lesson.
+The notebook reads three values from `.env` through `load_chat_client()` in `common/chat_client.py`. Later lessons call that same function. The values stay out of the lesson code so you can change the model without editing every notebook.
 
 | Name | Example | Meaning |
 | --- | --- | --- |

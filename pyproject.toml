@@ -1,7 +1,7 @@
 [project]
 name = "ai-engineering-lab"
 version = "0.1.0"
-description = "Add your description here"
+description = "Hands-on lessons for building small AI features with a local model."
 readme = "README.md"
 authors = [
     { name = "Issath Khan", email = "issathkhan91@gmail.com" }
@@ -16,9 +16,11 @@ dependencies = [
     "python-dotenv>=1.2.4",
 ]
 
-[project.scripts]
-ai-engineering-lab = "ai_engineering_lab:main"
-
 [build-system]
 requires = ["uv_build>=0.13.10,<0.14.0"]
 build-backend = "uv_build"
+
+# Install the common/ folder so every notebook can write `from common... import ...`.
+[tool.uv.build-backend]
+module-name = "common"
+module-root = ""

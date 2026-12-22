@@ -2,7 +2,7 @@
 
 This lesson connects two programs. A small tool server holds the facts. The notebook asks a chat model which tool to call, calls that tool, and then asks the model to answer from the tool text.
 
-The notebook is `01_choose_and_call_a_tool.ipynb`. The server is `tool_server.py`. Read this page first, then run the notebook from top to bottom.
+The notebook is `01_choose_and_call_a_tool.ipynb`. The server is `common/tool_server.py`. The connection helpers are in `common/tool_client.py`. Lesson 4 uses both files again, so they live in the shared `common/` folder. Read this page first, then run the notebook from top to bottom.
 
 Ollama must be running, and `qwen3:4b` must be downloaded. This lesson does not use the embedding model.
 
@@ -56,7 +56,7 @@ I don't have an answer.
 
 ## Why the docstring matters
 
-Each function in `tool_server.py` has a docstring. FastMCP turns that docstring into the tool description. The planner sees the name and the description, not the Python code.
+Each function in `common/tool_server.py` has a docstring. FastMCP turns that docstring into the tool description. The planner sees the name and the description, not the Python code.
 
 ```text
 def get_kettle_step() -> str:
